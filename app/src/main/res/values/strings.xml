@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">AwayReply</string>
+    <string name="notification_listener_label">AwayReply Notification Auto-Reply</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Away</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_activity">Activity</string>
+
+    <!-- Status -->
+    <string name="status_active_title">Auto-reply is active</string>
+    <string name="status_active_subtitle">Monitoring %1$d apps · %2$s cooldown</string>
+    <string name="status_paused_title">Auto-reply is paused</string>
+    <string name="status_paused_subtitle">Tap the switch when you step away</string>
+    <string name="status_setup_title">Notification access needed</string>
+    <string name="status_setup_subtitle">Grant notification access so AwayReply can reply for you</string>
+    <string name="status_screen_on_note">Waiting until your screen turns off</string>
+    <string name="status_listener_disconnected">Service reconnecting… toggle notification access if stuck</string>
+
+    <!-- Setup & Troubleshooting -->
+    <string name="setup_card_title">Setup &amp; troubleshooting</string>
+    <string name="setup_all_good">All permissions &amp; checks look good</string>
+    <string name="setup_notif_access_title">Notification access</string>
+    <string name="setup_notif_access_granted">Enabled and ready</string>
+    <string name="setup_notif_access_missing">Required to read incoming message alerts and send quick replies</string>
+    <string name="setup_open_settings">Open settings</string>
+    <string name="setup_restricted_title">Setting greyed out? (Android 13+)</string>
+    <string name="setup_restricted_desc">If Notification Access shows \"Restricted setting\", open App Info, tap the ⋮ menu, choose \"Allow restricted settings\", then return.</string>
+    <string name="setup_open_app_info">App info</string>
+    <string name="setup_lock_title">Fingerprint lock &amp; hidden previews</string>
+    <string name="setup_lock_desc">WhatsApp, Signal, and Messenger hide notification content or disable quick replies when app lock is on or sensitive content is hidden. Android 15+ may also redact OTP-like texts.</string>
+    <string name="setup_view_guide">View guide</string>
+    <string name="setup_battery_title">Background reliability</string>
+    <string name="setup_battery_ok">Unrestricted background usage</string>
+    <string name="setup_battery_warn">Battery optimization may pause replies when your phone sleeps</string>
+    <string name="setup_battery_button">Battery settings</string>
+
+    <!-- Message Editor -->
+    <string name="message_section_title">Away message</string>
+    <string name="message_field_label">Custom reply sent automatically</string>
+    <string name="message_field_placeholder">Type your away message…</string>
+    <string name="message_default">I\'m away from my phone right now and will get back to you soon.</string>
+    <string name="message_group_default">I\'m currently away and will catch up on this group chat shortly.</string>
+    <string name="message_save_badge">Saved locally</string>
+    <string name="message_templates_label">Quick templates</string>
+    <string name="prefix_toggle_title">Add [Auto-reply] prefix</string>
+    <string name="prefix_toggle_desc">Clearly marks replies as automated for recipients</string>
+    <string name="prefix_default">[Auto-reply]</string>
+    <string name="message_preview_button">Test rules</string>
+
+    <!-- Group & Behavior Controls -->
+    <string name="rules_section_title">Reply behavior</string>
+    <string name="group_reply_title">Reply in group chats</string>
+    <string name="group_reply_desc">Uses Android\'s group conversation flag when supported</string>
+    <string name="group_custom_toggle">Use separate group reply</string>
+    <string name="group_message_label">Group chat reply message</string>
+    <string name="cooldown_title">Cooldown per chat</string>
+    <string name="cooldown_desc">Wait before replying to the same person or group again</string>
+    <string name="screen_off_title">Only when screen is off</string>
+    <string name="screen_off_desc">Won\'t interrupt while you\'re actively using your phone</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_header_title">Messaging apps</string>
+    <string name="apps_header_subtitle">Choose which apps can trigger automatic notification replies.</string>
+    <string name="apps_installed_section">Installed on this device</string>
+    <string name="apps_other_section">Other supported apps</string>
+    <string name="apps_enable_all">Enable all</string>
+    <string name="apps_disable_all">Clear all</string>
+    <string name="apps_installed_badge">Installed</string>
+    <string name="apps_not_installed_badge">Not installed</string>
+    <string name="apps_group_supported">Groups supported</string>
+
+    <!-- Activity Screen -->
+    <string name="activity_header_title">Local activity</string>
+    <string name="activity_header_subtitle">Stored only on this device. Message contents are never saved.</string>
+    <string name="activity_empty_title">No reply activity yet</string>
+    <string name="activity_empty_desc">Once auto-reply is on and a message notification arrives, you\'ll see delivery status and skip reasons here.</string>
+    <string name="activity_clear">Clear</string>
+    <string name="activity_log_names_title">Show chat &amp; sender labels</string>
+    <string name="activity_log_names_desc">When off, logs only the app name and reply outcome</string>
+    <string name="activity_stat_sent">Sent</string>
+    <string name="activity_stat_skipped">Skipped</string>
+    <string name="activity_stat_blocked">Blocked</string>
+
+    <!-- Privacy & About -->
+    <string name="privacy_action">Privacy &amp; guide</string>
+    <string name="privacy_badge">Offline · No tracking · Open source style</string>
+    <string name="privacy_dialog_title">Privacy &amp; setup guide</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear_logs_confirm_title">Clear local log?</string>
+    <string name="clear_logs_confirm_desc">This permanently removes all recorded auto-reply events from this device.</string>
+
+    <!-- Rule Simulator -->
+    <string name="sim_title">Preview reply rules</string>
+    <string name="sim_desc">Test how your current settings handle a sample notification. Nothing is sent or logged.</string>
+    <string name="sim_app_label">App</string>
+    <string name="sim_group_toggle">Simulate group chat</string>
+    <string name="sim_hidden_toggle">Simulate hidden / locked content</string>
+    <string name="sim_screen_toggle">Simulate screen currently on</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AwayReply",
+  "description": "Privacy-first offline auto-reply utility using Android notification replies for WhatsApp, Messenger, Signal, Telegram, and group chats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
