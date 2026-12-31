@@ -19,13 +19,18 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android SDK platform 37
+      - name: Accept Android SDK licenses & install API 37
         run: |
-          yes | sdkmanager --licenses || true
-          sdkmanager "platforms;android-37.0" "build-tools;36.0.0"
+          SDK_DIR="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          if [ -x "$SDK_DIR/cmdline-tools/latest/bin/sdkmanager" ]; then
+            SDKM="$SDK_DIR/cmdline-tools/latest/bin/sdkmanager"
+          else
+            SDKM="$(find "$SDK_DIR/cmdline-tools" -name sdkmanager -type f | sort -V | tail -n 1)"
+          fi
+          echo "Using sdkmanager: $SDKM"
+          yes | "$SDKM" --sdk_root="$SDK_DIR" --licenses || true
+          "$SDKM" --sdk_root="$SDK_DIR" "platform-tools" "platforms;android-37.0" || \
+            "$SDKM" --sdk_root="$SDK_DIR" "platform-tools" "platforms;android-37"
 
       - name: Prepare debug.keystore
         run: |
