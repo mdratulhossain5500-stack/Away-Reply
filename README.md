@@ -1,4 +1,4 @@
-#AwayReply 🤖💬
+# AwayReply 🤖💬
 
 Smart, Safe, and Automated Replies for WhatsApp, IMO, and Messenger.
 AwayReply is an intelligent messaging automation app designed to send automated responses whenever you are busy, away, or unavailable. Unlike traditional bots that risk account bans, AwayReply simulates natural message replies directly through system notifications—keeping your accounts 100% safe and ban-free.
