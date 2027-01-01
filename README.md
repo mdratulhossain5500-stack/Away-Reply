@@ -13,9 +13,9 @@ AwayReply is an intelligent messaging automation app designed to send automated 
 
 # 📱 Platform Availability
 
-• **Android: ✅ Available Now**
-• **Linux: 🚧 Coming Soon**
-• **Windows: 🚧 Coming Soon**
+* **Android: ✅ Available Now**
+* **Linux: 🚧 Coming Soon**
+* **Windows: 🚧 Coming Soon**
 
 # 🚀 Getting Started (Android)
 
