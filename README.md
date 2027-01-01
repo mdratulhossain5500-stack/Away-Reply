@@ -57,5 +57,5 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 # 📄 License
 
-Distributed under the . See LICENSE for more information.
+Distributed under the GPU general public v3 licence . See LICENSE for more information.
 Made with ❤️ for seamless communication.
